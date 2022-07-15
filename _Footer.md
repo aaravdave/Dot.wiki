@@ -1,1 +1,1 @@
-© 2021 DScript
+© 2022 DotScript

@@ -5,3 +5,4 @@ This is DotScript, otherwise known as DScript, a programming language made in Py
 * Variables
 * Built-ins
 * Conditions and Looping
+* Miscellaneous

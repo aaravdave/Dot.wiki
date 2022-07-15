@@ -3,6 +3,6 @@ This is DotScript, otherwise known as DScript, a programming language made in Py
 
 ## Table of Contents
 * [Components](https://github.com/aaravdave/DotScript/wiki/Components)
-* Built-ins
-* Conditions and Looping
-* Miscellaneous
+* [Built-ins](https://github.com/aaravdave/DotScript/wiki/Built-ins)
+* [Conditions and Looping](https://github.com/aaravdave/DotScript/wiki/Conditions-and-Looping)
+* [Miscellaneous](https://github.com/aaravdave/DotScript/wiki/Miscellaneous)

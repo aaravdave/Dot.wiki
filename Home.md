@@ -1,5 +1,5 @@
-# Welcome to the DotScript documentation!
-This is DotScript, otherwise known as DScript, a programming language made in Python. It is created to mimic English and to be easy to use to learn the fundamentals of programming.
+# Welcome to the Dot documentation!
+This is Dot, a programming language made in Python. It is created to mimic English and to be easy to use to learn the fundamentals of programming.
 
 ## Table of Contents
 * [Components](https://github.com/aaravdave/DotScript/wiki/Components)
